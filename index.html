@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A simple Student Registration System with add/edit/delete, validation and localStorage persistence." />
+  <title>Student Registration System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1>Student Registration System</h1>
+      <p class="lead">Register student details (Name, Student ID, Email, Contact). Edit, delete and persist records using Local Storage.</p>
+      <nav>
+        <a href="#register" class="nav-link">Register</a>
+        <a href="#records" class="nav-link">View Records</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="register" class="card form-card">
+      <h2>Register Student</h2>
+      <form id="studentForm" novalidate>
+        <div class="row">
+          <label for="name">Student Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="row">
+          <label for="studentId">Student ID</label>
+          <input type="text" id="studentId" name="studentId" required>
+        </div>
+        <div class="row">
+          <label for="email">Email ID</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="row">
+          <label for="contact">Contact Number</label>
+          <input type="text" id="contact" name="contact" required>
+        </div>
+
+        <div class="actions">
+          <button type="submit" id="submitBtn">Add Student</button>
+          <button type="button" id="resetBtn">Reset</button>
+        </div>
+
+        <p id="msg" class="msg" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="records" class="card records-card">
+      <h2>Registered Students</h2>
+      <div id="recordsContainer" class="records-container">
+        <table id="studentsTable" class="students-table">
+          <thead>
+            <tr>
+              <th>Student Name</th>
+              <th>Student ID</th>
+              <th>Email ID</th>
+              <th>Contact No.</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="table-actions">
+        <button id="clearAll">Clear All Records</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Made by Mohit — Student Registration System Assignment</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
