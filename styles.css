@@ -1,0 +1,81 @@
+/* Dark themed responsive styling */
+:root{
+--bg:#c2d8f1; /* deep slate */
+--card:#0b1220;
+--muted:#9aa7b2;
+--accent:#3ddc84;
+--danger:#ff6b6b;
+--glass: rgba(255,255,255,0.03);
+--max-width:1100px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:linear-gradient(180deg,#071018 0%, var(--bg) 100%);
+  color:#e6eef3;
+  -webkit-font-smoothing:antialiased;
+}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+
+.site-header{padding:1.25rem 0;border-bottom:1px solid rgba(255,255,255,0.03)}
+.header-inner{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.site-header h1{margin:0;font-size:1.6rem}
+.lead{margin:0;color:var(--muted)}
+nav{margin-left:auto}
+.nav-link{color:var(--muted);text-decoration:none;margin-left:1rem}
+.nav-link:hover{color:var(--accent)}
+
+.card{background:var(--card);padding:1rem;border-radius:12px;margin-top:1rem;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+.form-card h2, .records-card h2{margin-top:0}
+
+/* Form layout */
+.row{display:flex;flex-direction:column;margin-bottom:0.75rem}
+.row label{font-size:0.9rem;color:var(--muted);margin-bottom:0.35rem}
+.row input{padding:0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:var(--glass);color:inherit;outline:none}
+.row input:focus{box-shadow:0 0 0 3px rgba(61,220,132,0.06);border-color:rgba(61,220,132,0.18)}
+
+.actions{display:flex;gap:0.5rem;align-items:center;margin-top:0.5rem}
+button{background:transparent;color:inherit;border:1px solid rgba(255,255,255,0.06);padding:0.55rem 0.85rem;border-radius:8px;cursor:pointer}
+button:hover{transform:translateY(-1px)}
+#submitBtn{background:linear-gradient(90deg,var(--accent),#2fd07d);border:none;color:#062017}
+#resetBtn{background:transparent}
+.msg{margin-top:0.5rem;color:var(--accent)}
+
+/* Table styles */
+.records-container{margin-top:0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.03);overflow:hidden}
+.students-table{width:100%;border-collapse:collapse}
+.students-table thead{background:rgba(255,255,255,0.02)}
+.students-table th, .students-table td{padding:0.6rem 0.75rem;text-align:left;font-size:0.92rem;border-bottom:1px solid rgba(255,255,255,0.02)}
+.students-table tbody tr:hover{background:rgba(255,255,255,0.02)}
+.action-btn{padding:0.35rem 0.55rem;border-radius:6px;margin-right:0.35rem}
+.edit{background:rgba(61,220,132,0.12);border:1px solid rgba(61,220,132,0.08)}
+.delete{background:rgba(255,107,107,0.08);border:1px solid rgba(255,107,107,0.06)}
+.table-actions{margin-top:0.6rem}
+#clearAll{background:var(--danger);border:none;color:white}
+
+.small{font-size:0.82rem;color:var(--muted)}
+.site-footer{margin-top:1.25rem;padding:1rem 0;border-top:1px solid rgba(255,255,255,0.02)}
+
+/* Responsive breakpoints */
+@media (max-width:640px){
+  .header-inner{gap:0.6rem}
+  .site-header h1{font-size:1.2rem}
+  .row{margin-bottom:0.6rem}
+  .actions{flex-direction:column;align-items:stretch}
+  .students-table th, .students-table td{font-size:0.82rem;padding:0.5rem}
+}
+
+@media (min-width:641px) and (max-width:1024px){
+  .header-inner h1{font-size:1.4rem}
+  .form-card{padding:1rem}
+  .records-container{max-height:420px}
+}
+
+@media (min-width:1025px){
+  .header-inner{align-items:center}
+  .form-card{display:block}
+  .records-container{max-height:520px}
+}
