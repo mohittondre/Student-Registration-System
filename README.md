@@ -1,6 +1,3 @@
-Here is a clean, full **README.md** file you can use for your GitHub submission:
-
----
 
 # **Student Registration System**
 
@@ -106,30 +103,8 @@ Built with CSS media queries — supports:
 
 ---
 
-## 📸 **Screenshots (Add Before Uploading to GitHub)**
-
-*(Add screenshots of your UI here for better presentation)*
-
----
-
-## 📤 **How to Upload on GitHub**
-
-1. Create a new GitHub repository.
-2. Upload the **index.html**, **styles.css**, **script.js**, **README.md** files.
-3. Make **separate commits** for each file:
-
-   * Commit 1: `Added index.html`
-   * Commit 2: `Added styles.css`
-   * Commit 3: `Added script.js`
-   * Commit 4: `Added README.md`
-4. Share the repository link.
-
----
-
 ## ✨ **Author**
 
 Developed by **Mohit T.**
 
 ---
-
-If you'd like, I can **add screenshots**, **improve styling**, or **generate your GitHub commit messages** automatically.
